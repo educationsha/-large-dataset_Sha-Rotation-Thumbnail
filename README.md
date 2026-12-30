@@ -210,6 +210,9 @@ If you use or discuss this implementation, please cite the published book chapte
 AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
 Ph.D. in Computer Science & Engineering
   
+AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
+Ph.D. in Computer Science & Engineering
+  
 AI Researcher & Engineer | Computer Vision | UAV Intelligence | Edge AI | Autonomous Systems
 
 GitHub: https://github.com/educationsha
